@@ -57,3 +57,6 @@ Mesh| Multiple connections| High reliability
 4. Conclusion
 
 Network topologies describe how devices are connected in a network. Each topology has its own advantages and disadvantages. The suitable topology depends on network size, cost, and requirements.
+## Network Topologies Diagram
+
+![Network Topologies](17d25fba-e5df-494f-8cc5-c42b41f63a09.jpeg)
