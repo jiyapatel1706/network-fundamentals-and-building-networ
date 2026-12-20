@@ -77,3 +77,6 @@ Layer 1 – Physical Layer
 5. Conclusion
 
 Networking allows computers and other devices to communicate and share resources. The OSI Model explains network communication through seven layers. Understanding these layers helps us learn networking concepts and troubleshoot network problems.
+## 6. OSI Model Diagram
+
+![OSI Model Diagram](OSI_Model_Diagram.png)
